@@ -8,9 +8,12 @@ I build AI-powered products from client discovery and UX through architecture, d
 
 ## Selected work
 
-- **[WVCC Construction OS / Engineer C](https://www.calluengconstruction.com/)** — I built the construction operations platform as a solo developer. Engineer C turns English and Taglish visitor conversations into structured project briefs the office can follow up on.
-- **Jexity Chat at Evelan** — I architected the product from scratch: a Next.js dashboard, a real-time Convex backend, and an embeddable chat widget.
-- **[AyosGawa](https://ayosgawa.com/)** — My 3D voxel portfolio demonstrating how AI agents work on a code repository.
+<a href="https://www.calluengconstruction.com/"><img src="./assets/project-cards/engineer-c.svg" alt="Engineer C / WVCC: Bilingual AI intake that turns chats into project briefs for the office." width="345"></a>
+<img src="./assets/project-cards/jexity-chat.svg" alt="Jexity Chat: Architected a real-time chat platform and embeddable widget at Evelan." width="345">
+<a href="https://ayosgawa.com/"><img src="./assets/project-cards/ayosgawa.svg" alt="AyosGawa: A 3D voxel portfolio that shows how AI agents work on a code repository." width="345"></a>
+<a href="https://github.com/reyesprince31/Portfolio"><img src="./assets/project-cards/react-portfolio.svg" alt="React Portfolio: An earlier iteration of my personal portfolio, built with React and Vite." width="345"></a>
+
+**Explore:** [Engineer C live site](https://www.calluengconstruction.com/) · [AyosGawa demo](https://ayosgawa.com/) · [Earlier portfolio source](https://github.com/reyesprince31/Portfolio)
 
 ## How I work
 
