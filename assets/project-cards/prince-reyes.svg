@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="248" viewBox="0 0 650 248" role="img" aria-labelledby="title desc">
+  <title id="title">Prince Reyes</title>
+  <desc id="desc">My current portfolio of product designs and working software.</desc>
+  <rect x="1" y="1" width="648" height="246" rx="22" fill="#101827" stroke="#536179" stroke-width="2"/>
+  <path d="M24 1h602" stroke="#7dd3fc" stroke-width="2" opacity=".55"/>
+  <rect x="533" y="30" width="84" height="84" rx="16" fill="#142f3c" stroke="#7dd3fc" stroke-opacity=".3"/>
+  <g transform="translate(547 44) scale(1.04)" fill="none" stroke="#7dd3fc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="12" width="38" height="29" rx="4"/><path d="M8 20h38m-26 7-5 4 5 4m14-8 5 4-5 4m-5-9-3 10"/></g>
+  <g font-family="system-ui, sans-serif">
+    <text x="29" y="47" fill="#7dd3fc" font-size="21" font-weight="700" letter-spacing="1.8">04 / CURRENT PORTFOLIO</text>
+    <text x="29" y="106" fill="#f5f7fa" font-size="45" font-weight="750">Prince Reyes</text>
+    <text x="30" y="151" fill="#d7e1ee" font-size="25">Product design concepts and</text>
+    <text x="30" y="181" fill="#d7e1ee" font-size="25">software I’ve built.</text>
+    <path d="M30 196h590" stroke="#405068"/>
+    <text x="30" y="226" fill="#7dd3fc" font-size="20" font-weight="660" letter-spacing="1.1">PRODUCT DESIGN   /   ENGINEERING</text>
+    <path d="M595 222l17-15m-13 0h13v13" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
