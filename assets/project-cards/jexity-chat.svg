@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="248" viewBox="0 0 650 248" role="img" aria-labelledby="title desc">
+  <title id="title">Jexity Chat</title>
+  <desc id="desc">Architected a real-time chat platform and embeddable widget at Evelan.</desc>
+  <rect x="1" y="1" width="648" height="246" rx="22" fill="#101827" stroke="#536179" stroke-width="2"/>
+  <path d="M24 1h602" stroke="#a5b4fc" stroke-width="2" opacity=".55"/>
+  <rect x="533" y="30" width="84" height="84" rx="16" fill="#1e284b" stroke="#a5b4fc" stroke-opacity=".3"/>
+  <g transform="translate(547 44) scale(1.04)" fill="none" stroke="#a5b4fc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="12" width="24" height="17" rx="4"/><path d="M14 29v6l7-6m15-8h9v17H28l-7 5v-8m-6-16h10"/></g>
+  <g font-family="system-ui, sans-serif">
+    <text x="29" y="47" fill="#a5b4fc" font-size="21" font-weight="700" letter-spacing="1.8">02 / PRODUCT ARCHITECTURE</text>
+    <text x="29" y="106" fill="#f5f7fa" font-size="45" font-weight="750">Jexity Chat</text>
+    <text x="30" y="151" fill="#d7e1ee" font-size="25">Architected a real-time chat platform</text>
+    <text x="30" y="181" fill="#d7e1ee" font-size="25">and embeddable widget at Evelan.</text>
+    <path d="M30 196h590" stroke="#405068"/>
+    <text x="30" y="226" fill="#a5b4fc" font-size="20" font-weight="660" letter-spacing="1.1">NEXT.JS   /   CONVEX</text>
+    
+  </g>
+</svg>
