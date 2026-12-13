@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="248" viewBox="0 0 650 248" role="img" aria-labelledby="title desc">
+  <title id="title">AyosGawa</title>
+  <desc id="desc">A 3D voxel portfolio that shows how AI agents work on a code repository.</desc>
+  <rect x="1" y="1" width="648" height="246" rx="22" fill="#101827" stroke="#536179" stroke-width="2"/>
+  <path d="M24 1h602" stroke="#fcd38a" stroke-width="2" opacity=".55"/>
+  <rect x="533" y="30" width="84" height="84" rx="16" fill="#32281c" stroke="#fcd38a" stroke-opacity=".3"/>
+  <g transform="translate(547 44) scale(1.04)" fill="none" stroke="#fcd38a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m27 9 17 10v18L27 47 10 37V19Zm-17 10 17 10 17-10M27 29v18m-9-32 17 10v9"/></g>
+  <g font-family="system-ui, sans-serif">
+    <text x="29" y="47" fill="#fcd38a" font-size="21" font-weight="700" letter-spacing="1.8">03 / INDEPENDENT PROJECT</text>
+    <text x="29" y="106" fill="#f5f7fa" font-size="45" font-weight="750">AyosGawa</text>
+    <text x="30" y="151" fill="#d7e1ee" font-size="25">A 3D voxel portfolio that shows how</text>
+    <text x="30" y="181" fill="#d7e1ee" font-size="25">AI agents work on a code repository.</text>
+    <path d="M30 196h590" stroke="#405068"/>
+    <text x="30" y="226" fill="#fcd38a" font-size="20" font-weight="660" letter-spacing="1.1">3D VOXEL   /   AI AGENTS</text>
+    <path d="M595 222l17-15m-13 0h13v13" fill="none" stroke="#fcd38a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
