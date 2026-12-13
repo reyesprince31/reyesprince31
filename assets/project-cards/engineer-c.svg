@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="248" viewBox="0 0 650 248" role="img" aria-labelledby="title desc">
+  <title id="title">Engineer C / WVCC</title>
+  <desc id="desc">Bilingual AI intake that turns chats into project briefs for the office.</desc>
+  <rect x="1" y="1" width="648" height="246" rx="22" fill="#101827" stroke="#536179" stroke-width="2"/>
+  <path d="M24 1h602" stroke="#6ee7b7" stroke-width="2" opacity=".55"/>
+  <rect x="533" y="30" width="84" height="84" rx="16" fill="#122d28" stroke="#6ee7b7" stroke-opacity=".3"/>
+  <g transform="translate(547 44) scale(1.04)" fill="none" stroke="#6ee7b7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 31h21l8 7v-7h5V14H11zm7-10h19m-19 5h13"/><path d="M29 14V9m-3 0h6"/></g>
+  <g font-family="system-ui, sans-serif">
+    <text x="29" y="47" fill="#6ee7b7" font-size="21" font-weight="700" letter-spacing="1.8">01 / CLIENT PRODUCT</text>
+    <text x="29" y="106" fill="#f5f7fa" font-size="45" font-weight="750">Engineer C / WVCC</text>
+    <text x="30" y="151" fill="#d7e1ee" font-size="25">Bilingual AI intake that turns chats</text>
+    <text x="30" y="181" fill="#d7e1ee" font-size="25">into project briefs for the office.</text>
+    <path d="M30 196h590" stroke="#405068"/>
+    <text x="30" y="226" fill="#6ee7b7" font-size="20" font-weight="660" letter-spacing="1.1">SOLO BUILD   /   CONSTRUCTION OS</text>
+    <path d="M595 222l17-15m-13 0h13v13" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
